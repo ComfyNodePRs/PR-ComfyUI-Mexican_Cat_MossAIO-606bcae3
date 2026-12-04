@@ -6,7 +6,7 @@
 
 
 
-**MossImage(AIO)** — это универсальная кастомная нода («всё в одном») для [ComfyUI](https://github.com), разработанная специально под архитектуру **MOSS-Image**. Она объединяет загрузку моделей (Diffusion и GGUF), управление LoRA, визуальную сетку пропорций и разрешения, 42 пресета стилей, улучшение промптов и описание референсов через Qwen LLM, настройки SLG и Flow Shift, апскейл SeedVR2, процедурное плёночное зерно, сравнение «До / После» и живой мониторинг оборудования в одном компактном окне.
+**MossImage(AIO)** — это универсальная кастомная нода («всё в одном») для [ComfyUI](https://github.com/comfyanonymous/ComfyUI), разработанная специально под архитектуру **MOSS-Image**. Она объединяет загрузку моделей (Diffusion и GGUF), управление LoRA, визуальную сетку пропорций и разрешения, 42 пресета стилей, улучшение промптов и описание референсов через Qwen LLM, настройки SLG и Flow Shift, апскейл SeedVR2, процедурное плёночное зерно, сравнение «До / После» и живой мониторинг оборудования в одном компактном окне.
 
 
 
@@ -115,38 +115,24 @@
 ### Способ 2: Ручная установка (`git clone`)
 
 1. Перейдите в папку `ComfyUI/custom_nodes/`:
-
-&#x20;  ```bash
-
-&#x20;  cd ComfyUI/custom_nodes
-
-&#x20;  ```
+```bash
+cd ComfyUI/custom_nodes
+```
 
 2. Клонируйте репозиторий:
-
-&#x20;  ```bash
-
-&#x20;  git clone https://github.com
-
-&#x20;  ```
+```bash
+git clone https://github.com/StasyanYar/ComfyUI-Mexican_Cat_MossAIO.git
+```
 
 3. Установите зависимости в окружение Python, которое использует ComfyUI:
-
-&#x20;  * **Стандартный Python / venv:**
-
-&#x20;    ```bash
-
-&#x20;    pip install -r ComfyUI-Mexican_Cat_MossAIO/requirements.txt
-
-&#x20;    ```
-
-&#x20;  * **ComfyUI Portable (Windows):**
-
-&#x20;    ```bash
-
-&#x20;    .\python_embeded\python.exe -m pip install -r ComfyUI\custom_nodes\ComfyUI-Mexican_Cat_MossAIO\requirements.txt
-
-&#x20;    ```
+* **Стандартный Python / venv:**
+```bash
+pip install -r ComfyUI-Mexican_Cat_MossAIO/requirements.txt
+```
+* **ComfyUI Portable (Windows):**
+```bash
+.\python_embeded\python.exe -m pip install -r ComfyUI\custom_nodes\ComfyUI-Mexican_Cat_MossAIO\requirements.txt
+```
 
 4. Перезапустите ComfyUI и обновите страницу в браузере с очисткой кэша (`Ctrl + F5`).
 
@@ -292,7 +278,7 @@
 
 * **Mexican Cat Studio — MossImage(AIO):** Copyright © 2026 Mexican Cat Studio (Stas Yaroshevsky). Распространяется под лицензией **Apache License 2.0** (см. [`LICENSE`](LICENSE)).
 
-* **Ядро загрузчика GGUF (`gguf_core.py`):** адаптировано из проекта [ComfyUI-GGUF](https://github.com) от **City96** (Copyright © 2024 City96), лицензия **Apache License 2.0** (см. [`NOTICE`](NOTICE)).
+* **Ядро загрузчика GGUF (`gguf_core.py`):** адаптировано из проекта [ComfyUI-GGUF](https://github.com/city96/ComfyUI-GGUF) от **City96** (Copyright © 2024 City96), лицензия **Apache License 2.0** (см. [`NOTICE`](NOTICE)).
 
 
 
