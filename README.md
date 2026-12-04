@@ -58,7 +58,6 @@
 
 
 
-> Place a screenshot of the node interface at `docs/screenshots/preview.png` and uncomment the line below before publishing:
 
 ![MossImage(AIO) Interface](docs/screenshots/preview.png)
 
