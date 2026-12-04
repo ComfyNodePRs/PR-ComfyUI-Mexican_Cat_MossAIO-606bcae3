@@ -120,7 +120,7 @@ cd ComfyUI/custom_nodes
 
 2. Clone this repository:
 ```bash
-git clone https://github.com
+git clone https://github.com/StasyanYar/ComfyUI-Mexican_Cat_MossAIO.git
 ```
 
 3. Install dependencies using the Python environment used by ComfyUI:
