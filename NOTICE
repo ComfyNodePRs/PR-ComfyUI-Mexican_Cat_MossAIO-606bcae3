@@ -1,0 +1,7 @@
+Mexican Cat Studio - MossImage(AIO)
+Copyright (c) 2026 Mexican Cat Studio (Stas Yaroshevsky)
+
+This product includes modified software components from:
+- ComfyUI-GGUF (https://github.com/city96/ComfyUI-GGUF)
+  Copyright (c) 2024 City96
+  Licensed under the Apache License, Version 2.0 (see gguf_core.py).
