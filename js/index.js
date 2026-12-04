@@ -2432,6 +2432,42 @@ async function setupStudioNode(node) {
     if (res.ok) lists = await res.json();
   } catch {}
 
+  node._aioReloadLists = async () => {
+    try {
+      const res = await api.fetchApi("/aio_studio/api/lists");
+      if (!res.ok) return;
+      const fresh = await res.json();
+      const cur = readState(node);
+      const sels = node._aioRootEl?.querySelectorAll("select.aio-sel");
+      if (!sels || sels.length < 8) return;
+      const refill = (sel, items, selectedVal) => {
+        if (!sel) return;
+        sel.innerHTML = "";
+        (items || ["None"]).forEach((it) => {
+          const o = el("option", null, it);
+          o.value = it;
+          if (it === selectedVal) o.selected = true;
+          sel.appendChild(o);
+        });
+      };
+      const mList = ["None", ...(fresh.models || []).filter((m) => !!cur.isGGUF ? m.toLowerCase().endsWith(".gguf") : !m.toLowerCase().endsWith(".gguf"))];
+      const cList = ["None", ...(fresh.clips || []).filter((c) => !!cur.isClipGGUF ? c.toLowerCase().endsWith(".gguf") : !c.toLowerCase().endsWith(".gguf"))];
+      const vList = ["None", "Baked / Auto", ...(fresh.vaes || [])];
+      const lList = ["None", ...(fresh.loras || [])];
+      refill(sels[0], mList, cur.model || "None");
+      refill(sels[1], cList, cur.clip || "None");
+      refill(sels[2], vList, cur.vae || "None");
+      refill(sels[3], lList, cur.turboLora || "None");
+      refill(sels[4], lList, cur.loras?.[0]?.name || "None");
+      refill(sels[5], lList, cur.loras?.[1]?.name || "None");
+      refill(sels[6], lList, cur.loras?.[2]?.name || "None");
+      refill(sels[8], fresh.samplers || ["euler"], cur.sampler || "euler");
+      refill(sels[9], fresh.schedulers || ["simple"], cur.scheduler || "simple");
+      refill(sels[10], ["Auto / None", ...(fresh.models || [])], cur.svrModel || "Auto / None");
+      refill(sels[11], ["Auto / None", ...(fresh.vaes || [])], cur.svrVae || "Auto / None");
+    } catch {}
+  };
+
   const st = readState(node);
 
   const header = el("div", "aio-header");
@@ -2694,6 +2730,13 @@ async function setupStudioNode(node) {
 
 app.registerExtension({
   name: "MexicanCatStudio.MossImageAIO",
+  refreshComboInNodes() {
+    for (const n of app.graph?._nodes || []) {
+      if ((n.type === NODE_NAME || n.comfyClass === NODE_NAME) && typeof n._aioReloadLists === "function") {
+        n._aioReloadLists();
+      }
+    }
+  },
   beforeRegisterNodeDef(nodeType, nodeData) {
     if (nodeData?.name !== NODE_NAME) return;
     const LG = window.LiteGraph || {};
