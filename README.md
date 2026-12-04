@@ -126,7 +126,7 @@
 
 &#x20;  ```bash
 
-&#x20;  git clone https://github.com/StasyanYar/ComfyUI-Mexican_Cat_MossAIO
+&#x20;  [git clone](https://github.com/StasyanYar/ComfyUI-Mexican_Cat_MossAIO)
 
 
 &#x20;  ```
