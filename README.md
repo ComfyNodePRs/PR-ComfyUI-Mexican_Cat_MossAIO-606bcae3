@@ -293,7 +293,7 @@ This node is specifically designed for the **MOSS-Image** architecture and enfor
 
 * **Mexican Cat Studio — MossImage(AIO):** Copyright © 2026 Mexican Cat Studio (Stas Yaroshevsky). Licensed under the **Apache License 2.0** (see [`LICENSE`](LICENSE)).
 
-* **GGUF Loader Core (`gguf_core.py`):** Adapted from [ComfyUI-GGUF](https://github.com) by **City96** (Copyright © 2024 City96), licensed under the **Apache License 2.0** (see [`NOTICE`](NOTICE)).
+* **GGUF Loader Core (`gguf_core.py`):** Adapted from [ComfyUI-GGUF](https://github.com/city96/ComfyUI-GGUF) by **City96** (Copyright © 2024 City96), licensed under the **Apache License 2.0** (see [`NOTICE`](NOTICE)).
 
 
 
