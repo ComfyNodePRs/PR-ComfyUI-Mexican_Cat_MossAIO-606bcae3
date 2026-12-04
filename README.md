@@ -111,43 +111,28 @@
 3. Click **Install** and restart ComfyUI.
 
 
-
 ### Method 2: Manual Installation (`git clone`)
 
 1. Navigate to your `ComfyUI/custom_nodes/` directory:
-
-&#x20;  ```bash
-
-&#x20;  cd ComfyUI/custom_nodes
-
-&#x20;  ```
+```bash
+cd ComfyUI/custom_nodes
+```
 
 2. Clone this repository:
-
-&#x20;  ```bash
-
-&#x20;  [git clone](https://github.com/StasyanYar/ComfyUI-Mexican_Cat_MossAIO)
-
-
-&#x20;  ```
+```bash
+git clone https://github.com
+```
 
 3. Install dependencies using the Python environment used by ComfyUI:
+* **Standard Python / venv:**
+```bash
+pip install -r ComfyUI-Mexican_Cat_MossAIO/requirements.txt
+```
+* **ComfyUI Portable (Windows):**
+```bash
+.\python_embeded\python.exe -m pip install -r ComfyUI\custom_nodes\ComfyUI-Mexican_Cat_MossAIO\requirements.txt
+```
 
-&#x20;  * **Standard Python / venv:**
-
-&#x20;    ```bash
-
-&#x20;    pip install -r ComfyUI-Mexican_Cat_MossAIO/requirements.txt
-
-&#x20;    ```
-
-&#x20;  * **ComfyUI Portable (Windows):**
-
-&#x20;    ```bash
-
-&#x20;    .\python_embeded\python.exe -m pip install -r ComfyUI\custom_nodes\ComfyUI-Mexican_Cat_MossAIO\requirements.txt
-
-&#x20;    ```
 
 4. Restart ComfyUI and refresh your browser (`Ctrl + F5`).
 
