@@ -6,7 +6,7 @@
 
 
 
-**MossImage(AIO)** is an all-in-one custom node for [ComfyUI](https://github.com) built around the **MOSS-Image** architecture. It consolidates model loading (Diffusion & GGUF), LoRA management, visual aspect-ratio sizing, 42 prompt style presets, Qwen LLM prompt expansion and vision captioning, SLG / Flow Shift controls, SeedVR2 upscaling, procedural film grain, before/after comparison, and live hardware telemetry into a single compact interface.
+**MossImage(AIO)** is an all-in-one custom node for [ComfyUI](https://github.com/comfyanonymous/ComfyUI) built around the **MOSS-Image** architecture. It consolidates model loading (Diffusion & GGUF), LoRA management, visual aspect-ratio sizing, 42 prompt style presets, Qwen LLM prompt expansion and vision captioning, SLG / Flow Shift controls, SeedVR2 upscaling, procedural film grain, before/after comparison, and live hardware telemetry into a single compact interface.
 
 
 
@@ -126,7 +126,8 @@
 
 &#x20;  ```bash
 
-&#x20;  git clone https://github.com
+&#x20;  git clone https://github.com/StasyanYar/ComfyUI-Mexican_Cat_MossAIO
+
 
 &#x20;  ```
 
