@@ -58,7 +58,6 @@
 
 
 
-> Поместите скриншот интерфейса в `docs/screenshots/preview.png` и раскомментируйте строку ниже перед публикацией:
 
 ![MossImage(AIO) Interface](docs/screenshots/preview.png)
 
